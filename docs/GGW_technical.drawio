@@ -1,0 +1,250 @@
+<mxfile host="app.diagrams.net" modified="2024-01-15T10:00:00.000Z" agent="Mozilla/5.0" version="22.1.0" type="device">
+  <diagram name="Green Wall Generator - Technical Architecture" id="technical-arch">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Title -->
+        <mxCell id="title" value="🌿 Green Wall Generator - Technical Architecture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=26;fontStyle=1;fontColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="350" y="15" width="550" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== USER INTERFACE LAYER ==================== -->
+        <mxCell id="ui-layer" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="400" height="340" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="ui-title" value="🖥️ USER INTERFACE LAYER (Streamlit)" style="text;html=1;strokeColor=none;fillColor=#C8E6C9;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;fontColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="380" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Sidebar Component -->
+        <mxCell id="ui-sidebar" value="📋 SIDEBAR" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#A5D6A7;strokeColor=#4CAF50;fontColor=#1B5E20;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="170" height="140" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="sidebar-items" value="• st.selectbox (Theme)&#xa;• st.text_input (API Key)&#xa;• st.slider (Cell Size)&#xa;• st.text_input (Custom Plant)&#xa;• st.text_area (Description)&#xa;• st.button (Generate Custom)" style="text;strokeColor=none;fillColor=#C8E6C9;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="ui-sidebar">
+          <mxGeometry y="25" width="170" height="115" as="geometry" />
+        </mxCell>
+        
+        <!-- Main Grid Component -->
+        <mxCell id="ui-grid" value="🖼️ MAIN GRID" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#A5D6A7;strokeColor=#4CAF50;fontColor=#1B5E20;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="120" width="170" height="140" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="grid-items" value="• 3x3 st.columns layout&#xa;• st.image (cell display)&#xa;• st.button 📍 (select)&#xa;• st.button 🔄 (swap)&#xa;• st.progress (generation)&#xa;• st.download_button" style="text;strokeColor=none;fillColor=#C8E6C9;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="ui-grid">
+          <mxGeometry y="25" width="170" height="115" as="geometry" />
+        </mxCell>
+        
+        <!-- Action Buttons -->
+        <mxCell id="ui-buttons" value="🎮 ACTION BUTTONS" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#A5D6A7;strokeColor=#4CAF50;fontColor=#1B5E20;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="275" width="170" height="90" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="buttons-items" value="• 🚀 Auto Generate (primary)&#xa;• 🎨 Regenerate Empty&#xa;• 🗑️ Clear Grid" style="text;strokeColor=none;fillColor=#C8E6C9;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="ui-buttons">
+          <mxGeometry y="25" width="170" height="65" as="geometry" />
+        </mxCell>
+        
+        <!-- Plant Selection Tabs -->
+        <mxCell id="ui-tabs" value="📑 PLANT TABS" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#A5D6A7;strokeColor=#4CAF50;fontColor=#1B5E20;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="275" width="170" height="90" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="tabs-items" value="• 🌿 Theme Plants Tab&#xa;• 📚 My Library Tab&#xa;• st.button (Add/Use)" style="text;strokeColor=none;fillColor=#C8E6C9;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="ui-tabs">
+          <mxGeometry y="25" width="170" height="65" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== BUSINESS LOGIC LAYER ==================== -->
+        <mxCell id="logic-layer" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="70" width="400" height="340" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="logic-title" value="⚙️ BUSINESS LOGIC LAYER (Python Classes)" style="text;html=1;strokeColor=none;fillColor=#BBDEFB;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;fontColor=#0D47A1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="80" width="380" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- PlantDesigner Class -->
+        <mxCell id="class-designer" value="🧠 PlantDesigner" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#90CAF9;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="120" width="170" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="designer-methods" value="@staticmethod&#xa;+ get_prompt_for_plant()&#xa;+ generate_custom_prompt()&#xa;+ get_plants_for_theme()" style="text;strokeColor=none;fillColor=#BBDEFB;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;fontFamily=Courier New;" vertex="1" parent="class-designer">
+          <mxGeometry y="25" width="170" height="75" as="geometry" />
+        </mxCell>
+        
+        <!-- ImageGenerator Class -->
+        <mxCell id="class-generator" value="🎨 ImageGenerator" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#90CAF9;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="120" width="170" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="generator-methods" value="- api_key: str&#xa;- client: pixellab.Client&#xa;+ generate(prompt, size)&#xa;+ _procedural_generate()" style="text;strokeColor=none;fillColor=#BBDEFB;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;fontFamily=Courier New;" vertex="1" parent="class-generator">
+          <mxGeometry y="25" width="170" height="75" as="geometry" />
+        </mxCell>
+        
+        <!-- PlantLibrary Class -->
+        <mxCell id="class-library" value="📚 PlantLibrary" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#90CAF9;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="240" width="170" height="150" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="library-methods" value="- library_dir: Path&#xa;- index_file: Path&#xa;- index: Dict&#xa;+ has_plant()&#xa;+ get_plant_image()&#xa;+ save_plant()&#xa;+ save_custom_plant()&#xa;+ get_all_plants()" style="text;strokeColor=none;fillColor=#BBDEFB;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;fontFamily=Courier New;" vertex="1" parent="class-library">
+          <mxGeometry y="25" width="170" height="125" as="geometry" />
+        </mxCell>
+        
+        <!-- Session State -->
+        <mxCell id="session-state" value="💾 Session State" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#90CAF9;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="240" width="170" height="110" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="session-vars" value="st.session_state:&#xa;• grid[3][3]&#xa;• selected_cell&#xa;• selected_theme&#xa;• swap_mode&#xa;• first_swap_cell" style="text;strokeColor=none;fillColor=#BBDEFB;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;fontFamily=Courier New;" vertex="1" parent="session-state">
+          <mxGeometry y="25" width="170" height="85" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== DATA LAYER ==================== -->
+        <mxCell id="data-layer" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF9800;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="920" y="70" width="240" height="340" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="data-title" value="💾 DATA LAYER" style="text;html=1;strokeColor=none;fillColor=#FFE0B2;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;fontColor=#E65100;" vertex="1" parent="1">
+          <mxGeometry x="930" y="80" width="220" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- PLANT_DATABASE -->
+        <mxCell id="data-db" value="📖 PLANT_DATABASE (Dict)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFCC80;strokeColor=#FF9800;fontColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="940" y="120" width="200" height="115" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="db-content" value="6 Themes × 9 Plants each&#xa;= 54 pre-defined plants&#xa;&#xa;Each plant has:&#xa;  • name: str&#xa;  • prompt: str (for PixelLab)" style="text;strokeColor=none;fillColor=#FFE0B2;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="data-db">
+          <mxGeometry y="25" width="200" height="90" as="geometry" />
+        </mxCell>
+        
+        <!-- File Storage -->
+        <mxCell id="data-files" value="📁 File Storage" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFCC80;strokeColor=#FF9800;fontColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="940" y="250" width="200" height="140" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="files-content" value="data/&#xa;├─ plant_library.json&#xa;│   {plants: {}, &#xa;│    custom_plants: {}}&#xa;│&#xa;└─ plant_library/&#xa;    ├─ {hash}.png&#xa;    └─ custom_{id}.png" style="text;strokeColor=none;fillColor=#FFE0B2;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;fontFamily=Courier New;" vertex="1" parent="data-files">
+          <mxGeometry y="25" width="200" height="115" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== EXTERNAL API LAYER ==================== -->
+        <mxCell id="api-layer" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#F44336;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="450" width="400" height="140" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="api-title" value="☁️ EXTERNAL API LAYER" style="text;html=1;strokeColor=none;fillColor=#FFCDD2;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;fontColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="50" y="460" width="380" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- PixelLab API -->
+        <mxCell id="api-pixellab" value="🎨 PixelLab API" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#EF9A9A;strokeColor=#F44336;fontColor=#B71C1C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="500" width="180" height="75" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="pixellab-content" value="pixellab.Client(secret=key)&#xa;.generate_image_pixflux(&#xa;  description, image_size)" style="text;strokeColor=none;fillColor=#FFCDD2;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;fontFamily=Courier New;" vertex="1" parent="api-pixellab">
+          <mxGeometry y="25" width="180" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Fallback Generator -->
+        <mxCell id="api-fallback" value="🔧 Fallback (Procedural)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#EF9A9A;strokeColor=#F44336;fontColor=#B71C1C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="500" width="160" height="75" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="fallback-content" value="PIL.Image based&#xa;Random pixel generation&#xa;Color palette by keywords" style="text;strokeColor=none;fillColor=#FFCDD2;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="api-fallback">
+          <mxGeometry y="25" width="160" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== DEPENDENCIES ==================== -->
+        <mxCell id="deps-layer" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#9C27B0;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="450" width="320" height="140" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="deps-title" value="📦 DEPENDENCIES (requirements.txt)" style="text;html=1;strokeColor=none;fillColor=#E1BEE7;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;fontColor=#6A1B9A;" vertex="1" parent="1">
+          <mxGeometry x="490" y="460" width="300" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="deps-content" value="streamlit&gt;=1.28.0    # Web framework&#xa;Pillow&gt;=10.0.0        # Image processing&#xa;pixellab              # Pixel art API" style="text;strokeColor=none;fillColor=#E1BEE7;align=left;verticalAlign=top;spacingLeft=20;spacingTop=10;whiteSpace=wrap;rounded=1;fontSize=11;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="490" y="500" width="300" height="75" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== OUTPUT ==================== -->
+        <mxCell id="output-layer" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#4CAF50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="840" y="450" width="320" height="140" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="output-title" value="📤 OUTPUT" style="text;html=1;strokeColor=none;fillColor=#C8E6C9;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;fontColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="850" y="460" width="300" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="output-content" value="🖼️ 3x3 Grid Display (real-time)&#xa;💾 PNG Download (192x192 or 384x384)&#xa;📚 Persistent Library (reusable plants)&#xa;🔄 Interactive editing (swap/replace)" style="text;strokeColor=none;fillColor=#C8E6C9;align=left;verticalAlign=top;spacingLeft=20;spacingTop=10;whiteSpace=wrap;rounded=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="850" y="500" width="300" height="75" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== ARROWS ==================== -->
+        <!-- UI to Logic -->
+        <mxCell id="arr-ui-logic" value="calls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;dashed=1;fontColor=#666666;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="240" as="sourcePoint" />
+            <mxPoint x="480" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Logic to Data -->
+        <mxCell id="arr-logic-data" value="reads/writes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;dashed=1;fontColor=#666666;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="880" y="240" as="sourcePoint" />
+            <mxPoint x="920" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Logic to API -->
+        <mxCell id="arr-logic-api" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F44336;strokeWidth=2;fontColor=#F44336;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="410" as="sourcePoint" />
+            <mxPoint x="240" y="450" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="690" y="430" />
+              <mxPoint x="240" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Legend -->
+        <mxCell id="legend" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#E0E0E0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="620" width="500" height="70" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-title" value="LEGEND:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#616161;" vertex="1" parent="1">
+          <mxGeometry x="50" y="625" width="60" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg-ui" value="🟢 UI Layer" style="text;html=1;strokeColor=none;fillColor=#E8F5E9;align=center;verticalAlign=middle;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="120" y="625" width="70" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg-logic" value="🔵 Logic Layer" style="text;html=1;strokeColor=none;fillColor=#E3F2FD;align=center;verticalAlign=middle;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="200" y="625" width="80" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg-data" value="🟠 Data Layer" style="text;html=1;strokeColor=none;fillColor=#FFF3E0;align=center;verticalAlign=middle;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="290" y="625" width="80" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg-api" value="🔴 External API" style="text;html=1;strokeColor=none;fillColor=#FFEBEE;align=center;verticalAlign=middle;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="625" width="80" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg-deps" value="🟣 Dependencies" style="text;html=1;strokeColor=none;fillColor=#F3E5F5;align=center;verticalAlign=middle;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="470" y="625" width="90" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg-file" value="File: green_wall_app.py (main application)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="50" y="655" width="250" height="20" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+
+

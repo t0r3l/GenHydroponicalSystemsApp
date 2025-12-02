@@ -1,0 +1,229 @@
+<mxfile host="app.diagrams.net" modified="2024-01-15T10:00:00.000Z" agent="Mozilla/5.0" version="22.1.0" type="device">
+  <diagram name="Green Wall Generator - Functional Flow" id="functional-flow">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Title -->
+        <mxCell id="title" value="🌿 Green Wall Generator - Functional Flow" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="250" y="20" width="500" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- User Action Start -->
+        <mxCell id="user-start" value="👤 USER" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="100" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Step 1: Select Theme -->
+        <mxCell id="step1" value="1️⃣ Select Theme&#xa;&#xa;Choose from 6 themes:&#xa;🌴 Tropical | 🏜️ Desert&#xa;🎋 Zen | 🌸 Cottage&#xa;🌿 Forest | 🌺 Mediterranean" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontColor=#1B5E20;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="90" width="180" height="90" as="geometry" />
+        </mxCell>
+        
+        <!-- Step 2: Click Generate -->
+        <mxCell id="step2" value="2️⃣ Click&#xa;🚀 Auto Generate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="480" y="100" width="150" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow from user to step1 -->
+        <mxCell id="arr1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2;" edge="1" parent="1" source="user-start" target="step1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow from step1 to step2 -->
+        <mxCell id="arr2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2;" edge="1" parent="1" source="step1" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- System Processing Box -->
+        <mxCell id="system-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="920" height="380" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="system-label" value="⚙️ SYSTEM PROCESSING (For each of 9 cells)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#1565C0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="230" width="400" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow from step2 to system -->
+        <mxCell id="arr3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=3;" edge="1" parent="1" source="step2" target="system-box">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Step 3: Random Select -->
+        <mxCell id="step3" value="3️⃣ Random Select&#xa;&#xa;Pick random plant&#xa;from theme&#xa;(repetition allowed)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1976D2;fontColor=#0D47A1;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="80" y="280" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Step 4: Check Library -->
+        <mxCell id="step4" value="4️⃣ Check Library&#xa;&#xa;Is plant image&#xa;already stored?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F9A825;fontColor=#F57F17;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="270" y="270" width="140" height="100" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow step3 to step4 -->
+        <mxCell id="arr4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1" source="step3" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Yes Path - Use Cached -->
+        <mxCell id="step-yes" value="✅ Use Cached Image&#xa;&#xa;Load from:&#xa;data/plant_library/{hash}.png" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#4CAF50;fontColor=#1B5E20;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="270" y="420" width="160" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow step4 to yes -->
+        <mxCell id="arr-yes" value="YES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4CAF50;strokeWidth=2;fontColor=#4CAF50;fontStyle=1;" edge="1" parent="1" source="step4" target="step-yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- No Path - Get Prompt -->
+        <mxCell id="step5" value="5️⃣ Get Prompt&#xa;&#xa;Retrieve pre-defined&#xa;PixelLab prompt from&#xa;PLANT_DATABASE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFECB3;strokeColor=#FF9800;fontColor=#E65100;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="275" width="150" height="90" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow step4 to step5 -->
+        <mxCell id="arr-no" value="NO" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F44336;strokeWidth=2;fontColor=#F44336;fontStyle=1;" edge="1" parent="1" source="step4" target="step5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Step 6: Call PixelLab -->
+        <mxCell id="step6" value="6️⃣ Generate Image&#xa;&#xa;☁️ Call PixelLab API&#xa;pixflux(prompt, 64x64)&#xa;→ Returns pixel art" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#F44336;fontColor=#B71C1C;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="670" y="275" width="150" height="90" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow step5 to step6 -->
+        <mxCell id="arr6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1" source="step5" target="step6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Step 7: Save to Library -->
+        <mxCell id="step7" value="7️⃣ Save to Library&#xa;&#xa;💾 Store image as PNG&#xa;📝 Update JSON index" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#9C27B0;fontColor=#4A148C;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="670" y="420" width="150" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow step6 to step7 -->
+        <mxCell id="arr7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1" source="step6" target="step7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Step 8: Update Grid -->
+        <mxCell id="step8" value="8️⃣ Update Grid Cell&#xa;&#xa;🖼️ Display image in grid&#xa;📊 Update progress bar&#xa;👁️ Real-time user view" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#03A9F4;fontColor=#01579B;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="510" width="160" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow yes to step8 -->
+        <mxCell id="arr8a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1" source="step-yes" target="step8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow step7 to step8 -->
+        <mxCell id="arr8b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1" source="step7" target="step8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Loop Decision -->
+        <mxCell id="loop" value="More&#xa;cells?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#FF9800;fontColor=#E65100;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="200" y="515" width="90" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow step8 to loop -->
+        <mxCell id="arr9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1" source="step8" target="loop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Loop back arrow -->
+        <mxCell id="arr-loop" value="YES (cell++)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2196F3;strokeWidth=2;fontColor=#1976D2;fontStyle=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="loop" target="step3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="550" />
+              <mxPoint x="60" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Complete -->
+        <mxCell id="complete" value="✨ COMPLETE!" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="170" y="640" width="150" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow loop to complete -->
+        <mxCell id="arr-complete" value="NO (all 9 done)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#4CAF50;strokeWidth=2;fontColor=#4CAF50;fontStyle=1;" edge="1" parent="1" source="loop" target="complete">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Final Actions -->
+        <mxCell id="final-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF9800;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="620" width="500" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="final-label" value="📦 FINAL USER ACTIONS" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#E65100;" vertex="1" parent="1">
+          <mxGeometry x="400" y="625" width="180" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow complete to final -->
+        <mxCell id="arr-final" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF9800;strokeWidth=2;" edge="1" parent="1" source="complete" target="final-box">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- View Result -->
+        <mxCell id="action1" value="👁️ View&#xa;3x3 Grid" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFECB3;strokeColor=#FF9800;fontColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="400" y="650" width="80" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Swap Plants -->
+        <mxCell id="action2" value="🔄 Swap&#xa;Plants" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFECB3;strokeColor=#FF9800;fontColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="650" width="80" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Replace Plant -->
+        <mxCell id="action3" value="📍 Replace&#xa;Plant" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFECB3;strokeColor=#FF9800;fontColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="600" y="650" width="80" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Download -->
+        <mxCell id="action4" value="⬇️ Download&#xa;PNG" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#FFFFFF;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="650" width="80" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Regenerate -->
+        <mxCell id="action5" value="🔁 New&#xa;Generation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFECB3;strokeColor=#FF9800;fontColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="650" width="80" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Legend -->
+        <mxCell id="legend" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#E0E0E0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="860" y="100" width="180" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-title" value="LEGEND" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#616161;" vertex="1" parent="1">
+          <mxGeometry x="860" y="105" width="180" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg1" value="🟢 User Action" style="text;html=1;strokeColor=none;fillColor=#C8E6C9;align=left;verticalAlign=middle;spacingLeft=5;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="130" width="160" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg2" value="🔵 System Process" style="text;html=1;strokeColor=none;fillColor=#BBDEFB;align=left;verticalAlign=middle;spacingLeft=5;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="155" width="160" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg3" value="🟡 Decision Point" style="text;html=1;strokeColor=none;fillColor=#FFF9C4;align=left;verticalAlign=middle;spacingLeft=5;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="180" width="160" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg4" value="🔴 External API" style="text;html=1;strokeColor=none;fillColor=#FFCDD2;align=left;verticalAlign=middle;spacingLeft=5;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="205" width="160" height="20" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="leg5" value="🟣 Storage" style="text;html=1;strokeColor=none;fillColor=#E1BEE7;align=left;verticalAlign=middle;spacingLeft=5;rounded=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="870" y="230" width="160" height="20" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+
+

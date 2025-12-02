@@ -1,0 +1,468 @@
+{
+  "plants": {
+    "645bca77683a": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "saguaro",
+      "name": "Saguaro Cactus",
+      "prompt": "pixel art of tall saguaro cactus, iconic desert cactus with arms, green with vertical ridges, white flowers on top, 64x64 pixel sprite, game asset",
+      "care": {
+        "temperature": "15-38\u00b0C",
+        "light": "Full sun",
+        "water": "Very low (monthly)"
+      },
+      "created_at": "2025-12-02T13:24:31.520383",
+      "image_path": "data/plant_library/645bca77683a.png"
+    },
+    "67f714038e89": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "barrel_cactus",
+      "name": "Barrel Cactus",
+      "prompt": "pixel art of barrel cactus, round ribbed shape, golden spines, yellow flowers on top, desert plant, 64x64 pixel art sprite",
+      "care": {
+        "temperature": "15-35\u00b0C",
+        "light": "Full sun",
+        "water": "Very low (monthly)"
+      },
+      "created_at": "2025-12-02T13:24:45.567566",
+      "image_path": "data/plant_library/67f714038e89.png"
+    },
+    "b46cebc092ab": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "sedum",
+      "name": "Sedum",
+      "prompt": "pixel art of sedum succulent, stonecrop ground cover, tiny fleshy leaves, pink flower clusters, 64x64 pixel sprite",
+      "care": {
+        "temperature": "5-25\u00b0C",
+        "light": "Full sun",
+        "water": "Low (every 2 weeks)"
+      },
+      "created_at": "2025-12-02T13:24:59.282285",
+      "image_path": "data/plant_library/b46cebc092ab.png"
+    },
+    "4314a99fc27b": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "string_of_pearls",
+      "name": "String of Pearls",
+      "prompt": "pixel art of string of pearls succulent, senecio rowleyanus, cascading green bead-like leaves, hanging plant, 64x64 pixel art",
+      "care": {
+        "temperature": "15-24\u00b0C",
+        "light": "Bright indirect",
+        "water": "Low (every 2 weeks)"
+      },
+      "created_at": "2025-12-02T13:25:07.857031",
+      "image_path": "data/plant_library/4314a99fc27b.png"
+    },
+    "5bcb22b2eb43": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "jade_plant",
+      "name": "Jade Plant",
+      "prompt": "pixel art of jade plant, crassula ovata, thick woody stems, oval fleshy green leaves, money tree, 64x64 pixel sprite",
+      "care": {
+        "temperature": "12-24\u00b0C",
+        "light": "Bright direct",
+        "water": "Low (every 2-3 weeks)"
+      },
+      "created_at": "2025-12-02T13:25:20.580955",
+      "image_path": "data/plant_library/5bcb22b2eb43.png"
+    },
+    "f63852e5d12e": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "prickly_pear",
+      "name": "Prickly Pear",
+      "prompt": "pixel art of prickly pear cactus, opuntia with flat paddle segments, red fruits on top, desert plant, 64x64 pixel art sprite",
+      "care": {
+        "temperature": "10-35\u00b0C",
+        "light": "Full sun",
+        "water": "Low (every 2 weeks)"
+      },
+      "created_at": "2025-12-02T13:25:30.545829",
+      "image_path": "data/plant_library/f63852e5d12e.png"
+    },
+    "3dd096bf75cc": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "aloe_vera",
+      "name": "Aloe Vera",
+      "prompt": "pixel art of aloe vera plant, thick spiky green leaves with spots, medicinal succulent, potted plant style, 64x64 pixel sprite",
+      "care": {
+        "temperature": "13-27\u00b0C",
+        "light": "Bright indirect",
+        "water": "Low (every 2-3 weeks)"
+      },
+      "created_at": "2025-12-02T13:25:41.159883",
+      "image_path": "data/plant_library/3dd096bf75cc.png"
+    },
+    "0839fad88fa4": {
+      "theme": "\ud83c\udf3a Mediterranean",
+      "plant_id": "fig_tree",
+      "name": "Fig Tree",
+      "prompt": "pixel art of fig tree branch, large lobed green leaves, purple figs, mediterranean fruit tree, 64x64 pixel sprite",
+      "care": {
+        "temperature": "15-32\u00b0C",
+        "light": "Full sun",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T13:56:55.472575",
+      "image_path": "data/plant_library/0839fad88fa4.png"
+    },
+    "e55912ab2ec5": {
+      "theme": "\ud83c\udf3a Mediterranean",
+      "plant_id": "geranium",
+      "name": "Geranium",
+      "prompt": "pixel art of red geranium in terracotta pot, pelargonium, bright red flower clusters, mediterranean balcony, 64x64 pixel art",
+      "care": {
+        "temperature": "15-28\u00b0C",
+        "light": "Full sun",
+        "water": "Moderate (when dry)"
+      },
+      "created_at": "2025-12-02T13:57:11.810518",
+      "image_path": "data/plant_library/e55912ab2ec5.png"
+    },
+    "6bd0bec775a4": {
+      "theme": "\ud83c\udf3a Mediterranean",
+      "plant_id": "cypress",
+      "name": "Cypress",
+      "prompt": "pixel art of italian cypress tree, tall narrow conifer, dark green columnar shape, tuscan landscape, 64x64 pixel sprite",
+      "care": {
+        "temperature": "10-35\u00b0C",
+        "light": "Full sun",
+        "water": "Low (drought tolerant)"
+      },
+      "created_at": "2025-12-02T13:57:48.394723",
+      "image_path": "data/plant_library/6bd0bec775a4.png"
+    },
+    "d679281478c3": {
+      "theme": "\ud83c\udf3a Mediterranean",
+      "plant_id": "olive_tree",
+      "name": "Olive Tree",
+      "prompt": "pixel art of olive tree branch, silver-green leaves, small olives, mediterranean plant, 64x64 pixel sprite",
+      "care": {
+        "temperature": "15-35\u00b0C",
+        "light": "Full sun",
+        "water": "Low (every 2 weeks)"
+      },
+      "created_at": "2025-12-02T13:57:58.924905",
+      "image_path": "data/plant_library/d679281478c3.png"
+    },
+    "b4a49668e739": {
+      "theme": "\ud83c\udf3a Mediterranean",
+      "plant_id": "rosemary",
+      "name": "Rosemary",
+      "prompt": "pixel art of rosemary herb, needle-like aromatic leaves, small blue flowers, culinary herb bush, 64x64 pixel sprite",
+      "care": {
+        "temperature": "10-30\u00b0C",
+        "light": "Full sun",
+        "water": "Low (every 2 weeks)"
+      },
+      "created_at": "2025-12-02T13:59:09.447140",
+      "image_path": "data/plant_library/b4a49668e739.png"
+    },
+    "37ebbb39dc94": {
+      "theme": "\ud83c\udf3a Mediterranean",
+      "plant_id": "bougainvillea",
+      "name": "Bougainvillea",
+      "prompt": "pixel art of bougainvillea, bright magenta pink bracts, mediterranean climbing vine, vibrant color, 64x64 pixel art",
+      "care": {
+        "temperature": "18-35\u00b0C",
+        "light": "Full sun",
+        "water": "Low (when dry)"
+      },
+      "created_at": "2025-12-02T13:59:53.383466",
+      "image_path": "data/plant_library/37ebbb39dc94.png"
+    },
+    "ee99e8dc7743": {
+      "theme": "\ud83c\udfdc\ufe0f Desert Oasis",
+      "plant_id": "agave",
+      "name": "Agave",
+      "prompt": "pixel art of agave plant, large pointed succulent leaves, blue-green rosette, sharp spines, desert plant, 64x64 pixel art",
+      "care": {
+        "temperature": "10-35\u00b0C",
+        "light": "Full sun",
+        "water": "Very low (monthly)"
+      },
+      "created_at": "2025-12-02T14:15:15.268598",
+      "image_path": "data/plant_library/ee99e8dc7743.png"
+    },
+    "50d5df4d9b85": {
+      "theme": "\ud83c\udf3f Forest Floor",
+      "plant_id": "moss_rock",
+      "name": "Moss Covered Rock",
+      "prompt": "pixel art of moss covered rock, grey stone with green moss patches, forest floor element, 64x64 pixel sprite",
+      "care": {
+        "temperature": "10-20\u00b0C",
+        "light": "Low shade",
+        "water": "High (mist daily)"
+      },
+      "created_at": "2025-12-02T16:18:25.707648",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/50d5df4d9b85.png"
+    },
+    "07dd6e821a46": {
+      "theme": "\ud83c\udf3f Forest Floor",
+      "plant_id": "wild_violet",
+      "name": "Wild Violet",
+      "prompt": "pixel art of wild violet flower, small purple woodland bloom, heart-shaped leaves, forest wildflower, 64x64 pixel art",
+      "care": {
+        "temperature": "10-22\u00b0C",
+        "light": "Partial shade",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T16:18:26.049405",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/07dd6e821a46.png"
+    },
+    "fbf94de2b4ee": {
+      "theme": "\ud83c\udf3f Forest Floor",
+      "plant_id": "bracket_fungus",
+      "name": "Bracket Fungus",
+      "prompt": "pixel art of bracket fungus on bark, shelf mushroom, brown layered fungi on tree trunk, 64x64 pixel sprite",
+      "care": {
+        "temperature": "10-20\u00b0C",
+        "light": "Deep shade",
+        "water": "High (humid)"
+      },
+      "created_at": "2025-12-02T16:18:26.103983",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/fbf94de2b4ee.png"
+    },
+    "80b085313761": {
+      "theme": "\ud83c\udf3f Forest Floor",
+      "plant_id": "forest_fern",
+      "name": "Forest Fern",
+      "prompt": "pixel art of forest fern, unfurling green fronds, woodland floor plant, dappled forest light, 64x64 pixel sprite",
+      "care": {
+        "temperature": "10-22\u00b0C",
+        "light": "Low shade",
+        "water": "High (keep moist)"
+      },
+      "created_at": "2025-12-02T16:18:26.203512",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/80b085313761.png"
+    },
+    "3d4405155f7b": {
+      "theme": "\ud83c\udf3f Forest Floor",
+      "plant_id": "ivy_vine",
+      "name": "Ivy Vine",
+      "prompt": "pixel art of ivy vine, hedera helix, climbing green leaves, woodland creeper, 64x64 pixel art sprite",
+      "care": {
+        "temperature": "10-25\u00b0C",
+        "light": "Low to medium",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T16:18:26.336049",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/3d4405155f7b.png"
+    },
+    "146112d3c766": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "palm_frond",
+      "name": "Palm Frond",
+      "prompt": "pixel art of palm frond leaf, areca palm, feathery green tropical leaf, elegant curved shape, pixel art style, 64x64 game sprite",
+      "care": {
+        "temperature": "18-30\u00b0C",
+        "light": "Bright indirect",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T16:18:45.939478",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/146112d3c766.png"
+    },
+    "adae17b9e4f8": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "tropical_fern",
+      "name": "Tropical Fern",
+      "prompt": "pixel art of tropical fern, curled fiddlehead fronds, lush green forest fern, delicate leaflets, 64x64 pixel sprite, game asset",
+      "care": {
+        "temperature": "16-24\u00b0C",
+        "light": "Low to medium",
+        "water": "High (keep moist)"
+      },
+      "created_at": "2025-12-02T16:18:46.002943",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/adae17b9e4f8.png"
+    },
+    "594e94f55d61": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "bird_of_paradise",
+      "name": "Bird of Paradise",
+      "prompt": "pixel art of bird of paradise flower, strelitzia reginae, orange and blue exotic bloom, large banana-like green leaves, tropical plant, vivid colors, 64x64 pixel sprite, game asset style",
+      "care": {
+        "temperature": "18-28\u00b0C",
+        "light": "Full sun",
+        "water": "Regular (twice weekly)"
+      },
+      "created_at": "2025-12-02T16:18:46.059533",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/594e94f55d61.png"
+    },
+    "d7fca3437468": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "philodendron",
+      "name": "Philodendron",
+      "prompt": "pixel art of philodendron plant, heart-shaped glossy green leaves, climbing tropical vine, lush foliage, pixel art style, 64x64 sprite, game asset",
+      "care": {
+        "temperature": "16-27\u00b0C",
+        "light": "Medium indirect",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T16:18:46.116365",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/d7fca3437468.png"
+    },
+    "e7285f1481fa": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "heliconia",
+      "name": "Heliconia",
+      "prompt": "pixel art of heliconia flower, lobster claw plant, hanging red and yellow bracts, tropical exotic, bold colors, 64x64 pixel art sprite",
+      "care": {
+        "temperature": "20-32\u00b0C",
+        "light": "Full sun",
+        "water": "High (daily in summer)"
+      },
+      "created_at": "2025-12-02T16:18:46.236559",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/e7285f1481fa.png"
+    },
+    "2dbea75295fb": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "bromeliad",
+      "name": "Bromeliad",
+      "prompt": "pixel art of bromeliad plant, rosette shape, pink and red center cup, spiky green leaves, tropical epiphyte, vibrant colors, 64x64 pixel art",
+      "care": {
+        "temperature": "15-27\u00b0C",
+        "light": "Bright indirect",
+        "water": "Low (fill cup monthly)"
+      },
+      "created_at": "2025-12-02T16:18:46.294694",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/2dbea75295fb.png"
+    },
+    "8b8cca4f7e39": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "monstera",
+      "name": "Monstera Deliciosa",
+      "prompt": "pixel art of monstera deliciosa plant, large green fenestrated swiss cheese leaves, tropical houseplant, vibrant green colors, clean pixel art style, 64x64 sprite, game asset, transparent background effect, detailed leaf holes",
+      "care": {
+        "temperature": "18-30\u00b0C",
+        "light": "Bright indirect",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T16:18:46.338104",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/8b8cca4f7e39.png"
+    },
+    "671cded99860": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "anthurium",
+      "name": "Anthurium",
+      "prompt": "pixel art of anthurium flower, red heart-shaped spathe, glossy waxy flower, tropical houseplant, bright red and green, 64x64 pixel sprite",
+      "care": {
+        "temperature": "20-28\u00b0C",
+        "light": "Bright indirect",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T16:19:11.322722",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/671cded99860.png"
+    },
+    "5ec754dd1a01": {
+      "theme": "\ud83c\udf34 Tropical Paradise",
+      "plant_id": "calathea",
+      "name": "Calathea",
+      "prompt": "pixel art of calathea plant, ornamental leaves with purple and green stripes, prayer plant, decorative pattern, pixel art 64x64, game sprite style",
+      "care": {
+        "temperature": "18-24\u00b0C",
+        "light": "Low to medium",
+        "water": "High (keep moist)"
+      },
+      "created_at": "2025-12-02T16:19:44.001277",
+      "image_path": "/home/torel/Projects/GenHydroponicalSystemsApp/data/plant_library/5ec754dd1a01.png"
+    },
+    "b866a2facff7": {
+      "theme": "\ud83c\udf3f Lush Foliage",
+      "plant_id": "dieffenbachia",
+      "name": "Dumb Cane",
+      "prompt": "pixel art of dieffenbachia for vertical garden, large cream and green spotted leaves, tropical plant, green wall cell, living wall module, 64x64 sprite",
+      "care": {
+        "temperature": "18-27\u00b0C",
+        "light": "Medium indirect",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T18:04:59.368149",
+      "image_path": "data/plant_library/b866a2facff7.png"
+    },
+    "91413be8b0ec": {
+      "theme": "\ud83c\udf3f Lush Foliage",
+      "plant_id": "philodendron",
+      "name": "Heartleaf Philodendron",
+      "prompt": "pixel art of heartleaf philodendron for vertical garden, glossy green heart leaves, compact climbing plant, green wall module, living wall cell, 64x64 sprite",
+      "care": {
+        "temperature": "16-27\u00b0C",
+        "light": "Medium indirect",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T18:06:54.422753",
+      "image_path": "data/plant_library/91413be8b0ec.png"
+    },
+    "509f81cf9d67": {
+      "theme": "\ud83c\udf3f Lush Foliage",
+      "plant_id": "spathiphyllum",
+      "name": "Peace Lily",
+      "prompt": "pixel art of peace lily for green wall, dark green leaves with white spathe flower, elegant vertical garden plant, living wall module, 64x64 sprite",
+      "care": {
+        "temperature": "18-26\u00b0C",
+        "light": "Low to medium",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T18:07:19.641104",
+      "image_path": "data/plant_library/509f81cf9d67.png"
+    },
+    "5a42e842f806": {
+      "theme": "\ud83c\udf3f Lush Foliage",
+      "plant_id": "calathea",
+      "name": "Calathea",
+      "prompt": "pixel art of calathea for vertical garden, decorative striped leaves purple and green, prayer plant, green wall module, living wall cell, 64x64 sprite",
+      "care": {
+        "temperature": "18-24\u00b0C",
+        "light": "Low to medium",
+        "water": "High (keep moist)"
+      },
+      "created_at": "2025-12-02T18:08:18.847436",
+      "image_path": "data/plant_library/5a42e842f806.png"
+    },
+    "a2b620823c01": {
+      "theme": "\ud83c\udf3f Lush Foliage",
+      "plant_id": "pothos",
+      "name": "Golden Pothos",
+      "prompt": "pixel art of golden pothos plant cell for green wall, heart-shaped variegated leaves, green and yellow foliage, vertical garden module, living wall plant, 64x64 sprite",
+      "care": {
+        "temperature": "18-30\u00b0C",
+        "light": "Low to bright indirect",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T18:08:54.630322",
+      "image_path": "data/plant_library/a2b620823c01.png"
+    }
+  },
+  "custom_plants": {
+    "fc06607367bd": {
+      "name": "blue orchyd\u00e9e",
+      "prompt": "pixel art of blue orchyd\u00e9e, detailed plant illustration, vibrant colors, 64x64 pixel sprite, game asset style, clean design",
+      "care": {
+        "temperature": "15-25\u00b0C",
+        "light": "Medium",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T13:28:03.738812",
+      "image_path": "data/plant_library/custom_fc06607367bd.png"
+    },
+    "a5345097bafb": {
+      "name": "blue orchyd\u00e9e",
+      "prompt": "pixel art of blue orchyd\u00e9e, detailed plant illustration, vibrant colors, 64x64 pixel sprite, game asset style, clean design",
+      "care": {
+        "temperature": "15-25\u00b0C",
+        "light": "Medium",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T13:28:53.810087",
+      "image_path": "data/plant_library/custom_a5345097bafb.png"
+    },
+    "f105eeb285e4": {
+      "name": "jasmin",
+      "prompt": "pixel art of jasmin, vibrant colors, 64x64 pixel sprite, game asset style, clean design",
+      "care": {
+        "temperature": "15-25\u00b0C",
+        "light": "Medium",
+        "water": "Moderate (weekly)"
+      },
+      "created_at": "2025-12-02T18:17:25.610211",
+      "image_path": "data/plant_library/custom_f105eeb285e4.png"
+    }
+  }
+}
