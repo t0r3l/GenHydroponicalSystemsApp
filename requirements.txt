@@ -1,5 +1,8 @@
-streamlit
+streamlit>=1.28.0
 torch
 transformers
 diffusers
 accelerate
+Pillow>=10.0.0
+pixellab
+openai>=1.0.0
